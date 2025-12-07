@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0b1021;
+}
+
+/* Hide default cursor for iOS-style pointer */
+@media (hover: hover) {
+  body, a, button, [data-cursor="snap"] {
+    cursor: none;
+  }
+}
+
+.container-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
