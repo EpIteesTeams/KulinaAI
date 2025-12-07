@@ -50,6 +50,9 @@
 </table>
 
 > 🔗 **Live Demo**: Jalankan `npm run dev` dan buka `http://localhost:3000`
+> atau bisa akses mirror berikut
+> https://testhac.biezz.my.id
+> https://hackathonweb2.biezz.my.id
 
 ---
 
