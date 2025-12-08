@@ -545,9 +545,5 @@ copies or substantial portions of the Software.
 ---
 
 <p align="center">
-  <strong>Made with ❤️ for UMKM Indonesia 🇮🇩</strong>
-</p>
-
-<p align="center">
   <a href="#️-ridha-foods---umkm-kuliner">⬆️ Kembali ke Atas</a>
 </p>
